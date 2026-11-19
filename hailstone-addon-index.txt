@@ -1,4 +1,5 @@
 hailstone-addon-index 1
+serial 1795098219
 # Hailstone's add-ons. Hailstone lists them all in its add-on store, and suggests a server's own add-on, on its login
 # screen, to a player whose login server lists one of its worlds. An add-on with no world line is for any server: it
 # is in the store and never suggested. Format: README.md. Sign with tools/sign.sh after every change.
@@ -17,4 +18,8 @@ addon autocombat projecthailstone/hailstone-autocombat 1cec1c02c81c578912f0b8dca
 addon dpsmeter projecthailstone/hailstone-dpsmeter 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
 addon autoaaspend projecthailstone/hailstone-autoaaspend 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
 addon buffbot projecthailstone/hailstone-buffbot 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
-signature e050e2d03417bc678e713deba943e31043917c96439e22e9a9bb1e147f6634bb186c64588784d33c6ea448ba2d19f84fb52fb862f35377bb33f853679376d908
+
+# Upscalers (Windows only; the add-ons need client 0.7.2-beta or later).
+addon xess projecthailstone/hailstone-xess 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
+addon fsr4 projecthailstone/hailstone-fsr4 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
+signature d12e56a854dae0d922862028db28e948446a7ad4112daefc18280ca2c0299cd025b9c7fac489bf2fba93dca597990953457eb0a406c91b45a94fcb5f52e9e70c
