@@ -1,5 +1,5 @@
 hailstone-addon-index 1
-serial 1795098951
+serial 1796176059
 # Hailstone's add-ons. Hailstone lists them all in its add-on store, and suggests a server's own add-on, on its login
 # screen, to a player whose login server lists one of its worlds. An add-on with no world line is for any server: it
 # is in the store and never suggested. Format: README.md. Sign with tools/sign.sh after every change.
@@ -21,8 +21,6 @@ addon buffbot projecthailstone/hailstone-buffbot 1cec1c02c81c578912f0b8dcae84277
 addon stow fryguy503/Hailstone-Stow e16e7fc20ffe507305a3c00bc9007f4d228b054e0a789bf89ccf4ab2d1caf58b
 addon suitcase fryguy503/Hailstone-Suitcase 09f46831acd8883b886a3d0dcf0f1dcf627998a7094ca19e543711533c31cefc
 addon sentinel fryguy503/hailstone-sentinel e610769e0eb17b1e8666f5b7359ac7c5d3a743944d2ee939c2256ad8fd198c5d
-addon crest fryguy503/hailstone-plater 52cd4869e167fb7c5e0a948d2643c0c2499d95c275c98f627dc26c5aa8679779
-addon pegworks fryguy503/hailstone-peggle eb59ac4ab21edf4913529f276d3717877e2e2aa9dd1054e7c0c954d7cc83f289
 addon dicewatch fryguy503/Dicewatch e6a69395292b8e2be9b8fb60534e5f9491de987f8c56ca9c215ec600f485f3cc
 
 # Tools (the tool kind needs client 0.7.0-beta or later).
@@ -31,4 +29,4 @@ addon texstudio projecthailstone/hailstone-texstudio 1cec1c02c81c578912f0b8dcae8
 # Upscalers (Windows only; the add-ons need client 0.7.2-beta or later).
 addon xess projecthailstone/hailstone-xess 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
 addon fsr4 projecthailstone/hailstone-fsr4 1cec1c02c81c578912f0b8dcae84277c60ddb80271cfa28793cc06bc7ae51608
-signature 533244259faab8bd42345b45b9911dadbaf7884e4415775c25086f6c3241635de4b34b27d2fd8667c131ba0589c1c5afc82a597916163324e8ad0db7582a6405
+signature 3ec9888e34bc4976cf56591105be5bc711f3d5330e7b2dedf6d66169d6b3eafc4af83be92becb1c283cfe123ed6709ce30b920380a70e1ebf75d948b45d97e0d
